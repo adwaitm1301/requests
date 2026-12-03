@@ -2779,6 +2779,7 @@ class TestPreparingURLs:
                 "http://xn--knigsgchen-b4a3dun.de/stra%C3%9Fe",
             ),
             (b"http://xn--n3h.net/", "http://xn--n3h.net/"),
+            ("http://example.com:0/x", "http://example.com:0/x"),
             (
                 b"http://[1200:0000:ab00:1234:0000:2552:7777:1313]:12345/",
                 "http://[1200:0000:ab00:1234:0000:2552:7777:1313]:12345/",
